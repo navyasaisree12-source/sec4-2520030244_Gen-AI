@@ -1,0 +1,433 @@
+id,question,expected_answer,actual_answer,score,status,timestamp
+Q001,What is tokenization in Generative AI?,Tokenization is the process of breaking text into smaller units called tokens.,"Tokenization in Generative AI refers to the process of breaking down input data, such as text or images, into smaller, manageable units called tokens. These tokens can be words, characters, or even features extracted from images.
+
+The purpose of tokenization in Generative AI is to enable the model to process and understand the input data more efficiently. By dividing the input data into smaller tokens, the model can:
+
+1. Reduce the complexity of the input data, making it easier to process.
+2. Improve the model's ability to capture patterns and relationships within the data.
+3. Enhance the model's ability to generate coherent and meaningful output.
+
+Tokenization is a crucial step in many Generative AI models, including:
+
+1. Language models: Tokenization is used to break down text into individual words or characters, allowing the model to understand the context and meaning of the input text.
+2. Image-to-image translation models: Tokenization is used to extract features from images, such as objects, colors, and textures, which are then used to generate new images.
+3. Text-to-image models: Tokenization is used to break down text into individual words or characters, which are then used to generate images that describe the text.
+
+Some common tokenization techniques used in Generative AI include:
+
+1. Wordpiece tokenization: This involves breaking down text into individual words or subwords (smaller units of words).
+2. Character-level tokenization: This involves breaking down text into individual characters.
+3. Feature extraction: This involves extracting features from images, such as objects, colors, and textures, which are then used as tokens.
+
+Overall, tokenization is an essential step in Generative AI, as it enables the model to process and understand the input data more efficiently, leading to improved performance and more coherent output.",100.0,PASS,2026-11-26 10:59:23
+Q002,What is a token?,"A token is a basic unit of text processed by a language model. It may be a word, part of a word, or a character.","A token is a small object or symbol that represents something of greater value or significance. Tokens can take many forms, including:
+
+1. Coins or currency: In economics, a token can be a small unit of currency used as a medium of exchange.
+2. Vouchers or coupons: Tokens can be used to represent a discount or reward, such as a coupon for a product or service.
+3. Digital tokens: In the digital world, tokens can be used to represent ownership or access to a digital asset, such as a cryptocurrency or a digital identity.
+4. Symbols or icons: Tokens can be used to represent a concept or idea, such as a logo or a symbol used in branding or marketing.
+5. Physical tokens: Tokens can be physical objects, such as a key, a badge, or a token of appreciation, that represent a value or privilege.
+
+In general, a token is something that stands in for something else, often to make it easier to use, understand, or interact with.",33.33,REVIEW,2026-11-26 10:59:45
+Q003,What is Byte Pair Encoding (BPE)?,BPE is a subword tokenization algorithm that repeatedly merges the most frequent adjacent pairs of symbols.,"Byte Pair Encoding (BPE) is a popular algorithm used in natural language processing (NLP) and machine learning, particularly in text compression and tokenization. It was first introduced by Google in 2017.
+
+BPE works by iteratively merging the most common pairs of bytes (characters) in a text corpus. The process starts with individual bytes and gradually combines them into larger units, such as subwords or subtokens, until a desired level of granularity is reached.
+
+Here's a step-by-step overview of the BPE process:
+
+1. **Initialization**: The algorithm starts with a set of individual bytes, which represent the individual characters in the text corpus.
+2. **Pairing**: The algorithm identifies the most common pairs of bytes in the corpus and merges them into a single byte. This process is repeated until all bytes have been paired.
+3. **Merging**: The paired bytes are then merged into larger units, such as subwords or subtokens, based on their frequency of occurrence.
+4. **Iteration**: The process is repeated until a desired level of granularity is reached, such as a certain number of subwords or a specific vocabulary size.
+
+BPE has several advantages, including:
+
+* **Improved vocabulary size**: BPE can reduce the vocabulary size of a text corpus, making it more efficient for downstream NLP tasks.
+* **Better handling of out-of-vocabulary words**: BPE can handle out-of-vocabulary words more effectively than traditional tokenization methods.
+* **Improved performance**: BPE can improve the performance of NLP models by reducing the dimensionality of the input data.
+
+However, BPE also has some limitations, including:
+
+* **Difficulty in handling rare words**: BPE can struggle to handle rare words or words with low frequency.
+* **Difficulty in handling out-of-vocabulary words**: While BPE can handle out-of-vocabulary words, it may not always be able to capture the nuances of these words.
+
+Overall, BPE is a powerful algorithm for text compression and tokenization, and it has been widely adopted in the NLP community.",100.0,PASS,2026-11-26 11:00:27
+Q004,What is WordPiece tokenization?,WordPiece is a subword tokenization algorithm that builds vocabulary by selecting subword units based on their likelihood.,"WordPiece tokenization is a type of subword tokenization technique used in natural language processing (NLP) and machine learning. It was introduced by Google in 2017 as a way to improve the efficiency and effectiveness of language models, such as BERT.
+
+In WordPiece tokenization, the input text is broken down into subwords, which are smaller units of text that are similar to words. These subwords are created by splitting words into subwords based on the frequency of their occurrence in a large corpus of text.
+
+Here's how it works:
+
+1. A large corpus of text is used to train a model that learns the frequency of each subword.
+2. The input text is then broken down into subwords based on the frequency of their occurrence in the corpus.
+3. If a word in the input text is not found in the corpus, it is split into subwords based on the most frequent subword in the corpus.
+4. The resulting subwords are then used as input to the language model.
+
+WordPiece tokenization has several advantages over traditional word-level tokenization, including:
+
+* Improved efficiency: WordPiece tokenization reduces the number of tokens required to represent a piece of text, making it faster to process and more efficient for large-scale NLP tasks.
+* Better handling of out-of-vocabulary words: WordPiece tokenization can handle out-of-vocabulary words by splitting them into subwords, which can help improve the performance of language models on tasks that involve unseen words.
+* Improved handling of rare words: WordPiece tokenization can also handle rare words by splitting them into subwords, which can help improve the performance of language models on tasks that involve rare words.
+
+Overall, WordPiece tokenization is a powerful technique for improving the efficiency and effectiveness of language models, and it has become a widely used technique in NLP research and practice.",100.0,PASS,2026-11-26 11:01:06
+Q005,What is SentencePiece?,SentencePiece is a tokenizer that treats text as a sequence of characters and can tokenize text without requiring spaces between words.,"SentencePiece is an open-source library used for training and fine-tuning pre-trained language models, particularly for tasks such as language modeling, text classification, and machine translation. It is designed to work with the popular transformer architecture and is widely used in the field of natural language processing (NLP).
+
+SentencePiece is particularly useful for tasks that require large amounts of text data, as it allows for efficient and effective training of language models on large datasets. It is also used for tasks such as text generation, sentiment analysis, and question answering.
+
+The key features of SentencePiece include:
+
+1. Efficient training: SentencePiece allows for efficient training of language models on large datasets, making it a popular choice for many NLP tasks.
+2. Pre-trained models: SentencePiece provides pre-trained models for many languages, which can be fine-tuned for specific tasks.
+3. Fine-tuning: SentencePiece allows for fine-tuning of pre-trained models on specific tasks, making it a popular choice for many NLP applications.
+4. Support for multiple architectures: SentencePiece supports multiple architectures, including transformer, recurrent neural networks (RNNs), and long short-term memory (LSTM) networks.
+
+Overall, SentencePiece is a powerful tool for NLP tasks that require efficient and effective training of language models on large datasets.",33.33,REVIEW,2026-11-26 11:01:32
+Q006,Why is tokenization important for language models?,Tokenization converts text into units that a language model can process and helps manage vocabulary and computational resources.,"Tokenization is important for language models because it allows them to break down text into individual units, known as tokens, which can be processed and analyzed separately. Tokenization is the process of dividing text into smaller units, such as words, subwords, or characters, that can be used as input for a language model.
+
+Tokenization is important for language models for several reasons:
+
+1. **Improved accuracy**: Tokenization helps to improve the accuracy of language models by allowing them to focus on individual words or subwords rather than entire sentences or paragraphs. This can lead to better understanding and interpretation of the text.
+2. **Efficient processing**: Tokenization enables language models to process text more efficiently, as they can focus on individual tokens rather than entire texts. This can lead to faster processing times and improved performance.
+3. **Subword modeling**: Tokenization is also important for subword modeling, which is a technique used in language models to represent words as a sequence of subwords (smaller units of words). Tokenization allows language models to represent words in this way, which can lead to better performance on tasks such as language translation and text classification.
+4. **Handling out-of-vocabulary words**: Tokenization helps language models to handle out-of-vocabulary words by breaking them down into smaller subwords that can be processed separately. This can lead to better performance on tasks such as language translation and text classification.
+5. **Preprocessing**: Tokenization is an important step in the preprocessing of text data for language models. It helps to remove punctuation, special characters, and other non-essential characters from the text, which can improve the accuracy of the model.
+
+In summary, tokenization is an important step in the development and training of language models, as it allows them to process text more efficiently, improve accuracy, and handle out-of-vocabulary words.",100.0,PASS,2026-11-26 11:02:10
+Q007,Why can Telugu text produce a different number of tokens compared to English text?,"Different languages have different scripts and vocabulary patterns, so tokenizers may split Telugu and English text differently.","Telugu text can produce a different number of tokens compared to English text due to the unique characteristics of the Telugu script and language.
+
+1.  **Script complexity**: Telugu script consists of 49 letters, 14 vowels, and 35 consonants. In contrast, the English alphabet has 26 letters. The additional letters and diacritical marks in Telugu can result in a higher number of tokens.
+2.  **Diacritical marks**: Telugu text often employs diacritical marks, such as the ""cā"" or ""cī"" marks, which indicate changes in vowel pronunciation. These marks can be considered as separate tokens, increasing the overall token count.
+3.  **Word boundaries**: Telugu words often have different word boundaries than English words. For example, in Telugu, the word ""తల్లి"" (talli) can be written with a single word boundary, whereas in English, the word ""mother"" would be written with two word boundaries (e.g., ""mo-ther"").
+4.  **Punctuation**: Telugu text may use different punctuation marks, such as the ""క్"" (k) mark, which is used to indicate a pause or a change in tone. These marks can be considered as separate tokens, contributing to the difference in token count.
+5.  **Language structure**: Telugu language has a complex grammatical structure, with many cases and tenses. This can result in a higher number of tokens, as each grammatical element is represented by a separate token.
+
+These factors contribute to the difference in token count between Telugu and English text. The unique characteristics of the Telugu script and language result in a higher number of tokens, which can impact natural language processing (NLP) tasks, such as text classification, sentiment analysis, and machine translation.",66.67,PASS,2026-11-26 11:02:48
+Q008,What is a token ratio?,Token ratio describes the relationship between the number of tokens and the number of words or characters in a text.,"A token ratio is a financial metric used to evaluate the performance of a company's stock options or employee stock purchase plans (ESPPs). It is calculated by dividing the number of outstanding shares by the number of shares available for issuance under the plan.
+
+The token ratio is typically expressed as a percentage and is used to determine the percentage of outstanding shares that are available for issuance under the plan. For example, if a company has 100,000 outstanding shares and 10,000 shares are available for issuance under an ESPP, the token ratio would be 10,000/100,000 or 10%.
+
+The token ratio is important because it can affect the value of the company's shares and the value of the options or shares available under the plan. A high token ratio can indicate that the company is issuing more shares than it has outstanding, which can lead to a decrease in the value of the company's shares. Conversely, a low token ratio can indicate that the company is issuing fewer shares than it has outstanding, which can lead to an increase in the value of the company's shares.
+
+The token ratio is often used by investors and analysts to evaluate the potential risks and rewards of a company's stock options or ESPPs. It can also be used to compare the token ratios of different companies in the same industry or sector.",33.33,REVIEW,2026-11-26 11:03:16
+Q009,What are input tokens?,Input tokens are the tokens contained in the prompt or message provided to a language model.,"Input tokens are a fundamental concept in natural language processing (NLP) and machine learning. In simple terms, input tokens refer to the individual units of text data that are processed and analyzed by a model or algorithm.
+
+Input tokens can be thought of as the individual words, characters, or subwords (smaller units of words) that make up a piece of text. For example, in the sentence ""Hello, world!"", the input tokens would be:
+
+* ""Hello""
+* ""world""
+* "","" (comma)
+* "" "" (space)
+
+These input tokens are then fed into a model or algorithm, which analyzes and processes them to extract meaning, intent, or other relevant information.
+
+In some cases, input tokens may also include special tokens, such as:
+
+* [UNK] (unknown token): used to represent words that are not in the model's vocabulary
+* [PAD] (padding token): used to pad the input sequence to a fixed length
+* [CLS] (class token): used as a special token to represent the class or label of the input text
+
+The choice of input tokens can vary depending on the specific NLP task, model architecture, and dataset being used.",33.33,REVIEW,2026-11-26 11:03:41
+Q010,What are output tokens?,Output tokens are the tokens generated by a language model in its response.,"Output tokens are the individual units of text that are generated by a model as its output. They are the discrete representations of the model's predictions, which can be words, characters, or other types of text units.
+
+In the context of natural language processing (NLP) and machine learning, output tokens are typically the individual words or characters that make up the model's predicted text. For example, if a model predicts the text ""Hello, world!"", the output tokens would be the individual words ""Hello"", ""world"", and the punctuation mark "","".
+
+Output tokens are often used in various NLP tasks, such as language modeling, text classification, and machine translation, where the model's output needs to be analyzed and processed further.",66.67,PASS,2026-11-26 11:03:57
+Q011,How is API cost calculated using tokens?,API cost is calculated using the number of input and output tokens and their respective per-token or per-token-unit prices.,"API cost calculation using tokens typically involves the following steps:
+
+1. **Token allocation**: The API provider allocates a certain number of tokens to the customer or developer. These tokens represent a specific amount of API usage.
+2. **Token usage**: When the developer uses the API, a certain number of tokens are consumed. The number of tokens consumed depends on the type of API request, such as a GET, POST, PUT, or DELETE request.
+3. **Token pricing**: The API provider sets a price for each token, which is usually based on the type of API request and the volume of usage.
+4. **Token balance**: The developer's token balance is tracked, and the number of tokens remaining is displayed.
+5. **Cost calculation**: When the developer's token balance falls below a certain threshold, the API provider calculates the cost of the remaining tokens. This is usually done by multiplying the number of remaining tokens by the price per token.
+
+For example, let's say an API provider offers 100 tokens for $10, and each token represents 1 unit of API usage. If a developer uses 50 tokens, their token balance would be 50 tokens. If they use 20 more tokens, their token balance would be 30 tokens. The API provider would then calculate the cost of the remaining 30 tokens as 30 tokens x $0.10 per token = $3.
+
+API cost calculation using tokens provides a flexible and scalable pricing model, allowing developers to use APIs without worrying about fixed costs or per-minute billing.",33.33,REVIEW,2026-11-26 11:04:28
+Q012,What is a context window in a language model?,A context window is the maximum number of tokens a language model can process in a single interaction.,"A context window in a language model refers to the amount of text or input that the model considers when generating a response or predicting the next word in a sequence. It is the amount of context that the model has access to when making predictions.
+
+In other words, the context window is the number of tokens (words or subwords) of the input text that the model takes into account when generating a response. For example, if the context window is 10, the model will consider the last 10 tokens of the input text when generating a response.
+
+The size of the context window can vary depending on the specific language model and the task it is being used for. Some common context window sizes include:
+
+* Small: 1-5 tokens (e.g., for predicting the next word in a sentence)
+* Medium: 10-20 tokens (e.g., for generating a short paragraph)
+* Large: 50-100 tokens (e.g., for generating a longer text or for tasks like machine translation)
+
+A larger context window allows the model to capture more context and relationships between words, but it also increases the amount of data required to train the model and can make it more computationally expensive to run.",66.67,PASS,2026-11-26 11:04:53
+Q013,What happens when the context window limit is exceeded?,"The model may be unable to process the entire input, and some earlier context may need to be removed or shortened.","When the context window limit is exceeded, the model is unable to process the input sequence due to the limitations of the context window size. The context window size is the maximum number of previous input tokens that the model can consider when generating the next token.
+
+If the context window limit is exceeded, the model will typically:
+
+1. Raise an error or exception, indicating that the input sequence is too long.
+2. Truncate the input sequence to fit within the context window limit.
+3. Use a technique called ""windowing"" or ""chunking"" to process the input sequence in smaller chunks, rather than trying to process the entire sequence at once.
+
+The specific behavior of the model when the context window limit is exceeded depends on the specific model architecture, the specific task being performed, and the specific implementation of the model. However, in general, exceeding the context window limit can lead to performance degradation or errors in the model's output.",100.0,PASS,2026-11-26 11:05:13
+Q014,What are rate limits in an AI API?,Rate limits restrict how many API requests or tokens can be used within a specific period.,"Rate limits in an AI API refer to the maximum number of requests that can be made to the API within a given time period. This is a mechanism implemented by the API provider to prevent abuse, ensure fair usage, and maintain the performance and stability of the API.
+
+Rate limits typically consist of two main components:
+
+1. **Request rate**: The maximum number of requests that can be made to the API within a specific time window (e.g., per minute, per hour, per day).
+2. **Time window**: The duration over which the request rate is measured (e.g., 1 minute, 1 hour, 1 day).
+
+For example, an AI API might have a rate limit of 100 requests per minute, which means that a client can make up to 100 requests to the API within a 1-minute time window. If the client exceeds this limit, the API may return an error response, indicating that the rate limit has been reached.
+
+Rate limits serve several purposes:
+
+1. **Prevent abuse**: Rate limits help prevent malicious actors from overwhelming the API with requests, which can lead to performance issues and security vulnerabilities.
+2. **Ensure fair usage**: Rate limits ensure that all clients use the API fairly and do not monopolize resources.
+3. **Maintain performance**: Rate limits help maintain the performance and stability of the API by preventing excessive traffic and ensuring that the system can handle a reasonable volume of requests.
+
+API providers often implement rate limits to balance the needs of their clients with the need to protect their resources and maintain the integrity of their services.",100.0,PASS,2026-11-26 11:05:46
+Q015,Why is token monitoring important?,"Token monitoring helps track usage, manage costs, and prevent exceeding context or API limits.","Token monitoring is important for several reasons:
+
+1. **Prevention of Token Cloning**: Token monitoring helps to prevent token cloning, which is a type of identity theft where an attacker creates a duplicate token to access a system or network. By monitoring tokens, organizations can detect and prevent such attacks.
+2. **Authentication and Authorization**: Token monitoring ensures that only authorized users can access a system or network. It verifies the authenticity of tokens and ensures that they are being used correctly, preventing unauthorized access.
+3. **Compliance and Regulatory Requirements**: Token monitoring helps organizations comply with regulatory requirements, such as PCI-DSS, HIPAA, and GDPR, which require the use of secure tokens for authentication and authorization.
+4. **Security Incident Detection**: Token monitoring can detect security incidents, such as token compromise or token theft, allowing organizations to respond quickly and take corrective action.
+5. **Risk Management**: Token monitoring helps organizations manage risk by identifying potential security threats and taking proactive measures to mitigate them.
+6. **Auditing and Forensic Analysis**: Token monitoring provides a record of all token-related activities, which can be used for auditing and forensic analysis in the event of a security incident.
+
+Overall, token monitoring is essential for ensuring the security and integrity of a system or network, and for preventing identity theft and other types of cyber threats.",33.33,REVIEW,2026-11-26 11:06:13
+Q016,What is autoregressive generation?,"Autoregressive generation is a process in which a model generates one token at a time, using previously generated tokens as context.","Autoregressive generation is a type of machine learning algorithm used for generating new data, such as text, images, or audio, based on patterns and structures learned from existing data. The algorithm works by predicting the next element in a sequence, given the previous elements, and then using this prediction to generate the next element.
+
+In autoregressive generation, the model is trained on a large dataset and learns to identify patterns and relationships between elements in the sequence. The model then uses this knowledge to predict the next element in the sequence, one step at a time. This process is repeated until the entire sequence is generated.
+
+Autoregressive generation is commonly used in natural language processing (NLP) for tasks such as language translation, text summarization, and text generation. It is also used in image and audio generation, such as generating new images or music based on a given style or dataset.
+
+The key characteristics of autoregressive generation are:
+
+1. Predictive modeling: The model predicts the next element in the sequence based on the previous elements.
+2. Sequential generation: The model generates the sequence one step at a time, using the predictions to guide the next step.
+3. Pattern-based: The model learns to identify patterns and relationships between elements in the sequence.
+
+Autoregressive generation has several advantages, including:
+
+1. Flexibility: Autoregressive models can be used for a wide range of tasks, from text generation to image and audio generation.
+2. Interpretability: The model's predictions can be interpreted as the next element in the sequence, making it easier to understand the generated data.
+3. Control: Autoregressive models can be controlled by adjusting the parameters of the model, allowing for more precise control over the generated data.
+
+However, autoregressive generation also has some limitations, including:
+
+1. Computational complexity: Autoregressive models can be computationally expensive to train and generate data.
+2. Limited capacity: Autoregressive models may struggle to capture complex patterns and relationships in the data.
+3. Dependence on data quality: The quality of the generated data depends on the quality of the training data.",33.33,REVIEW,2026-11-26 11:06:57
+Q017,What is next-token prediction?,Next-token prediction is the process of predicting the most likely next token based on the previous tokens.,"Next-token prediction is a task in natural language processing (NLP) where the goal is to predict the next token in a sequence of tokens, given the context of the previous tokens.
+
+In other words, given a sequence of words or characters, the model predicts the next word or character that should come next in the sequence. This task is often used in language modeling and text generation applications, such as language translation, text summarization, and chatbots.
+
+For example, if the input sequence is ""The quick brown fox"", the next-token prediction model would predict the next token in the sequence, which would be ""jumps"" or ""jumps over the lazy dog"", depending on the context and the specific task at hand.
+
+Next-token prediction is a fundamental task in NLP and has many applications in areas such as language translation, text generation, and chatbots.",100.0,PASS,2026-11-26 11:07:15
+Q018,What is a probability distribution in language generation?,A probability distribution assigns probabilities to possible next tokens that a language model may generate.,"In language generation, a probability distribution refers to a mathematical model that assigns a probability value to each possible output word or sequence of words. This distribution represents the likelihood of generating a particular word or sequence of words given a specific input, such as a prompt or context.
+
+In other words, a probability distribution in language generation is a way to quantify the uncertainty or confidence in predicting a particular word or sequence of words. The distribution is typically represented as a probability mass function (PMF) or a probability density function (PDF), which assigns a non-negative value to each possible output.
+
+For example, in a language model, the probability distribution might assign a higher probability to the word ""the"" than to the word ""a"", because ""the"" is more common in the language. Similarly, the distribution might assign a higher probability to the sequence ""I am going to the store"" than to the sequence ""I am going to the park"", because the latter sequence is less common.
+
+Probability distributions in language generation are used in various applications, such as:
+
+1. Language modeling: to predict the next word in a sequence
+2. Text generation: to generate coherent and contextually relevant text
+3. Machine translation: to translate text from one language to another
+4. Chatbots: to respond to user input in a natural and conversational way
+
+Some common types of probability distributions used in language generation include:
+
+1. Bernoulli distribution: used for binary classification tasks
+2. Multinomial distribution: used for categorical classification tasks
+3. Gaussian distribution: used for continuous variables
+4. Markov chain: used for modeling sequential dependencies
+
+Overall, probability distributions in language generation provide a way to quantify and model the uncertainty and complexity of language, enabling more accurate and effective language models and applications.",33.33,REVIEW,2026-11-26 11:07:52
+Q019,What is greedy decoding?,Greedy decoding selects the token with the highest probability at each generation step.,"Greedy decoding is a decoding algorithm used in error-correcting codes, particularly in the context of Reed-Solomon codes and other cyclic codes. It is a simple and efficient method for decoding errors in digital data transmission.
+
+In greedy decoding, the decoder starts by decoding the most likely error pattern, which is typically the one that is closest to the original codeword. The decoder then checks if the decoded word is a valid codeword. If it is, the decoder accepts the decoded word as the correct received word. If it is not, the decoder tries the next most likely error pattern and repeats the process until a valid codeword is found.
+
+The greedy decoding algorithm is called ""greedy"" because it makes the locally optimal choice at each step, without considering the global optimality of the solution. This approach is simple to implement and can be very effective in practice, but it may not always produce the optimal solution.
+
+Greedy decoding is often used in conjunction with other decoding techniques, such as iterative decoding or soft decoding, to improve the overall performance of the decoder.",33.33,REVIEW,2026-11-26 11:08:15
+Q020,What is sampling in text generation?,Sampling selects the next token randomly according to the probability distribution predicted by the model.,"In text generation, sampling refers to the process of selecting a subset of text from a larger dataset or model to generate new text. This is often done to create new, unique, or diverse text that is similar to the original dataset, but not identical.
+
+There are several types of sampling techniques used in text generation, including:
+
+1. **Random sampling**: This involves randomly selecting a subset of text from the dataset, without any consideration for the context or meaning of the text.
+2. **Contextual sampling**: This involves selecting text that is relevant to the context in which it is being used, such as selecting text that is similar to the previous text generated.
+3. **Diversity sampling**: This involves selecting text that is diverse in terms of its style, tone, and language, to create a more varied and interesting output.
+
+Sampling is often used in text generation models, such as language models and text generators, to:
+
+1. **Improve diversity**: By selecting text from different parts of the dataset, sampling can help to create more diverse and interesting output.
+2. **Reduce bias**: By selecting text that is representative of different styles and tones, sampling can help to reduce bias in the output.
+3. **Increase coherence**: By selecting text that is relevant to the context, sampling can help to create more coherent and meaningful output.
+
+Overall, sampling is an important technique in text generation, as it allows models to create new and interesting text that is similar to the original dataset, but not identical.",66.67,PASS,2026-11-26 11:08:46
+Q021,What is temperature in language model generation?,"Temperature controls the randomness of token selection. Lower values make outputs more predictable, while higher values increase randomness.","In language model generation, temperature refers to a hyperparameter that controls the randomness and diversity of the generated text.
+
+When generating text using a language model, the temperature parameter is used to control the probability distribution of the generated words. A lower temperature results in more deterministic and coherent output, while a higher temperature introduces more randomness and diversity in the generated text.
+
+In particular, the temperature parameter is used to control the following aspects:
+
+1. **Randomness**: A higher temperature introduces more randomness in the generated text, making it more likely to choose words that are not in the training data.
+2. **Diversity**: A higher temperature increases the diversity of the generated text, making it more likely to choose words that are not commonly used in the training data.
+3. **Coherence**: A lower temperature results in more coherent and context-dependent output, as the model is more likely to choose words that are relevant to the context.
+
+The temperature parameter is often used in conjunction with other hyperparameters, such as the learning rate and batch size, to fine-tune the performance of the language model.
+
+In practice, the optimal temperature value depends on the specific use case and the desired output of the language model. A common range for temperature is between 0.5 and 1.5, with 1.0 being a good starting point.",66.67,PASS,2026-11-26 11:09:14
+Q022,What is top-k sampling?,Top-k sampling limits token selection to the k most probable next tokens.,"Top-k sampling is a statistical sampling technique used to select a representative subset of data points from a larger dataset. The goal of top-k sampling is to reduce the size of the dataset while preserving the most important or informative data points.
+
+In top-k sampling, the k most frequent or informative data points are selected from the dataset, and the remaining data points are discarded. The k value is typically chosen based on the problem requirements, such as the desired level of accuracy or the computational resources available.
+
+Top-k sampling is commonly used in various applications, including:
+
+1. Data preprocessing: Top-k sampling can be used to reduce the size of a dataset before training a machine learning model.
+2. Data aggregation: Top-k sampling can be used to aggregate data from multiple sources or datasets.
+3. Data visualization: Top-k sampling can be used to select a representative subset of data points for visualization.
+
+The benefits of top-k sampling include:
+
+1. Reduced computational resources: By selecting only the most important data points, top-k sampling can reduce the computational resources required for data processing and analysis.
+2. Improved accuracy: Top-k sampling can help preserve the most important data points, which can improve the accuracy of machine learning models.
+3. Simplified data analysis: Top-k sampling can simplify data analysis by reducing the size of the dataset and focusing on the most important data points.
+
+However, top-k sampling also has some limitations, including:
+
+1. Loss of information: By discarding data points, top-k sampling can lose some of the information present in the original dataset.
+2. Biased sampling: If the k value is chosen incorrectly, top-k sampling can result in biased sampling, where certain data points are overrepresented or underrepresented.
+
+Overall, top-k sampling is a useful technique for reducing the size of a dataset while preserving the most important data points, but it requires careful consideration of the k value and the potential limitations of the technique.",66.67,PASS,2026-11-26 11:09:54
+Q023,What is top-p sampling?,Top-p sampling selects from the smallest group of tokens whose cumulative probability reaches a specified threshold p.,"Top-p sampling is a technique used in natural language processing (NLP) and machine learning, particularly in the context of language modeling and text generation. It is a method for sampling from a probability distribution over a sequence of tokens (e.g., words or characters) in a way that prioritizes the most likely or top-p probable tokens.
+
+In top-p sampling, the model is given a probability distribution over the next token in the sequence, and it selects the token with the highest probability. The process is repeated for each subsequent token in the sequence, with the model selecting the top-p probable token at each step.
+
+Top-p sampling is often used in applications such as:
+
+1. Language modeling: to generate coherent and contextually relevant text.
+2. Text summarization: to extract the most important information from a document.
+3. Question answering: to select the most relevant answer from a set of options.
+
+The benefits of top-p sampling include:
+
+1. Improved coherence and fluency: by selecting the most likely tokens, the model can generate more coherent and fluent text.
+2. Reduced noise and artifacts: by prioritizing the most probable tokens, the model can reduce the presence of noise and artifacts in the generated text.
+3. Increased efficiency: top-p sampling can be faster and more efficient than other sampling methods, such as random sampling or greedy sampling.
+
+However, top-p sampling also has some limitations and challenges, such as:
+
+1. Overfitting: the model may overfit to the training data and fail to generalize well to new, unseen data.
+2. Lack of diversity: the model may generate repetitive or unvaried text, as it prioritizes the most likely tokens over more diverse options.
+
+Overall, top-p sampling is a powerful technique for generating coherent and contextually relevant text, but it requires careful tuning and optimization to achieve the best results.",33.33,REVIEW,2026-11-26 11:10:33
+Q024,What are embeddings in Generative AI?,Embeddings are numerical vector representations of tokens or other data that capture semantic information.,"In Generative AI, embeddings refer to a mathematical representation of a piece of data, such as an image, text, or audio, as a dense vector in a high-dimensional space. This vector, called an embedding, captures the essential features and patterns of the original data, allowing it to be compressed and represented in a more compact form.
+
+Think of an embedding like a summary or a fingerprint of the original data. It retains the most important information about the data, but discards the less important details. This allows for efficient storage, processing, and comparison of large datasets.
+
+In Generative AI, embeddings are often used in various applications, such as:
+
+1. **Generative Adversarial Networks (GANs)**: Embeddings are used to represent the input data, which is then used to generate new, synthetic data that resembles the original data.
+2. **Autoencoders**: Embeddings are used to compress the input data, allowing for efficient storage and retrieval of the data.
+3. **Text-to-Image Synthesis**: Embeddings are used to represent text descriptions of images, which are then used to generate new images that match the text description.
+4. **Natural Language Processing (NLP)**: Embeddings are used to represent words, phrases, or sentences as vectors, allowing for efficient comparison and analysis of text data.
+
+The key benefits of embeddings in Generative AI include:
+
+* **Efficient representation**: Embeddings allow for compact representation of large datasets, making them easier to store and process.
+* **Improved generative capabilities**: Embeddings enable the generation of new data that is similar to the original data, allowing for more realistic and diverse outputs.
+* **Enhanced analysis and comparison**: Embeddings enable efficient comparison and analysis of data, allowing for better understanding of patterns and relationships.
+
+In summary, embeddings in Generative AI are a powerful tool for representing and processing data, enabling efficient storage, generation, and analysis of large datasets.",66.67,PASS,2026-11-26 11:11:14
+Q025,What is a token ID?,A token ID is a numerical identifier assigned to a token in a tokenizer's vocabulary.,"A token ID, also known as a token address or token contract address, is a unique identifier assigned to a token on a blockchain network. It is a string of characters that represents the location of a token's smart contract on the blockchain.
+
+Think of a token ID like a unique name or handle for a token, similar to how a username is used to identify a user on a social media platform. Just as a username is used to access a user's profile, a token ID is used to access and interact with the token's smart contract on the blockchain.
+
+Token IDs are typically generated by the blockchain network itself, and they are used to:
+
+1. Identify the token: Token IDs help distinguish one token from another on the blockchain.
+2. Access the token's contract: Token IDs are used to interact with the token's smart contract, which contains the rules and logic for the token's behavior.
+3. Transfer tokens: Token IDs are used to transfer tokens between wallets or accounts on the blockchain.
+
+In summary, a token ID is a unique identifier that represents a token's location on a blockchain network, allowing users to access and interact with the token's smart contract.",33.33,REVIEW,2026-11-26 11:11:39
+Q026,Why is positional encoding used in Transformers?,Positional encoding provides information about the position and order of tokens in a sequence.,"Positional encoding is used in Transformers to address the issue of positional information being lost during the self-attention mechanism. In the self-attention mechanism, the model attends to all positions in the input sequence simultaneously, which means that the position of each token is not explicitly encoded in the attention weights.
+
+Without positional encoding, the model would not be able to distinguish between tokens that are close in the input sequence, as the attention weights would be the same for all positions. This would lead to the model losing the positional information, which is crucial for tasks such as machine translation, where the order of words matters.
+
+Positional encoding adds a fixed vector to each token in the input sequence, which encodes the position of the token. This vector is learned during training and is added to the input embedding before it is passed through the self-attention mechanism. The positional encoding helps the model to capture the position information and use it to improve the performance on tasks that require it.
+
+There are two types of positional encoding commonly used in Transformers:
+
+1. Sinusoidal encoding: This is a learned encoding that is added to the input embedding. It is a sinusoidal function of the position, which is learned during training.
+2. Learned positional encoding: This is a learned encoding that is added to the input embedding. It is a learned vector that is added to the input embedding for each position.
+
+Both types of positional encoding have been shown to be effective in improving the performance of Transformers on various tasks.",100.0,PASS,2026-11-26 11:12:12
+Q027,What are sinusoidal positional encodings?,Sinusoidal positional encodings use sine and cosine functions of different frequencies to represent token positions.,"Sinusoidal positional encodings are a type of positional encoding used in deep learning models, particularly in the Transformer architecture. They are used to encode the position of each token (e.g., word or character) in a sequence into a numerical vector.
+
+In traditional positional encodings, the position of each token is encoded using a learned embedding, which can be computationally expensive to compute and store. In contrast, sinusoidal positional encodings use a mathematical formula to encode the position of each token in a more efficient and compact way.
+
+The formula for sinusoidal positional encodings is:
+
+`pos_encoding = sin(pos / 10000^(2k / d))`
+
+where:
+
+* `pos_encoding` is the encoded position vector
+* `pos` is the position of the token (integer)
+* `k` is the embedding dimension (a hyperparameter)
+* `d` is the sequence length (the number of tokens in the sequence)
+
+This formula produces a sinusoidal function that maps the position of each token to a continuous value between -1 and 1. The `10000^(2k / d)` term is a scaling factor that controls the frequency of the sinusoidal function.
+
+The advantages of sinusoidal positional encodings include:
+
+* They are more efficient to compute and store than traditional positional encodings
+* They are more stable and less prone to numerical instability
+* They can be used in models with large sequence lengths without increasing the computational cost
+
+Overall, sinusoidal positional encodings are a popular choice for many deep learning models, including the Transformer architecture, due to their efficiency and stability.",33.33,REVIEW,2026-11-26 11:12:46
+Q028,What is Rotary Positional Embedding (RoPE)?,RoPE is a positional encoding method that applies rotations to query and key representations to incorporate positional information.,"Rotary Positional Embedding (RoPE) is a technique used in natural language processing (NLP) to improve the performance of transformer-based models, such as BERT and RoBERTa, in handling out-of-vocabulary (OOV) words and long-range dependencies.
+
+In traditional positional encoding methods, such as sinusoidal encoding, the position of a token is encoded as a fixed vector, which can lead to issues with long-range dependencies and OOV words. RoPE addresses these limitations by using a rotary transformation to encode the position of a token.
+
+The rotary transformation is a circular shift operation that maps the position of a token to a new position in the embedding space. This transformation is applied to the position vector, which is then added to the original position vector to produce the final encoded position.
+
+RoPE has been shown to improve the performance of transformer-based models on various NLP tasks, including question answering, sentiment analysis, and text classification. It is particularly effective in handling OOV words and long-range dependencies, making it a useful technique for improving the robustness and generalizability of transformer-based models.",66.67,PASS,2026-11-26 11:13:09
+Q029,What is the role of a Transformer in Generative AI?,A Transformer is a neural network architecture that uses attention mechanisms to process relationships between tokens and generate or understand sequences.,"In Generative AI, a Transformer is a type of neural network architecture that plays a crucial role in the process of generating new, synthetic data that resembles the patterns and structures found in existing data.
+
+The primary role of a Transformer in Generative AI is to:
+
+1. **Process sequential data**: Transformers are designed to handle sequential data, such as text, images, or audio, which is a common input format for Generative AI models.
+2. **Learn patterns and relationships**: The Transformer's self-attention mechanism allows it to learn complex patterns and relationships between different elements in the input data, enabling it to capture long-range dependencies and contextual information.
+3. **Generate new data**: By processing the input data and learning its patterns and relationships, the Transformer can generate new, synthetic data that is similar in structure and style to the original data.
+
+In Generative AI models, the Transformer is often used in conjunction with other components, such as:
+
+* **Encoder**: to encode the input data into a compact representation
+* **Decoder**: to generate new data based on the encoded representation
+* **Generator**: to produce the final output
+
+The Transformer's ability to process sequential data and learn complex patterns and relationships makes it an essential component in many Generative AI applications, including:
+
+* **Text-to-text generation**: generating new text based on a given input text
+* **Image-to-image translation**: translating images from one domain to another
+* **Audio generation**: generating new audio data based on a given input audio signal
+
+In summary, the Transformer plays a critical role in Generative AI by enabling the model to process sequential data, learn complex patterns and relationships, and generate new, synthetic data that resembles the patterns and structures found in existing data.",66.67,PASS,2026-11-26 11:13:45
+Q030,How does a language model generate a response?,"A language model processes the input tokens, predicts the probability of possible next tokens, and generates a response one token at a time.","A language model generates a response through a process called ""predictive modeling,"" where it predicts the next word or sequence of words in a sentence based on the context and patterns learned from a large dataset of text.
+
+Here's a step-by-step explanation of how a language model generates a response:
+
+1. **Text Input**: The user inputs a question or prompt, which is then processed by the language model.
+2. **Tokenization**: The input text is broken down into individual words or tokens, which are then analyzed and processed by the model.
+3. **Contextualization**: The model uses contextual information, such as the user's input, to understand the context and intent behind the question.
+4. **Pattern Matching**: The model searches its vast knowledge base for patterns and relationships between words, phrases, and concepts.
+5. **Probability Calculation**: The model calculates the probability of each possible response based on the patterns and relationships found in the knowledge base.
+6. **Response Generation**: The model selects the most likely response based on the calculated probabilities and generates a response.
+7. **Post-processing**: The generated response is then refined and polished to ensure coherence, grammar, and fluency.
+
+The language model uses various techniques, such as:
+
+* **Deep learning**: Neural networks with multiple layers to learn complex patterns and relationships.
+* **Natural Language Processing (NLP)**: Techniques to analyze and understand human language, such as tokenization, part-of-speech tagging, and named entity recognition.
+* **Knowledge Graph**: A massive database of entities, relationships, and concepts to draw upon for generating responses.
+
+By combining these techniques, language models can generate human-like responses that are informative, coherent, and engaging.",33.33,REVIEW,2026-11-26 11:14:20
